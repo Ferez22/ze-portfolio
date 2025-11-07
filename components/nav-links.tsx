@@ -21,7 +21,7 @@ const NavLinks = () => {
         GitHub
       </Link>
       <Link
-        href="https://discord.gg/P5XxPwX8"
+        href="https://discord.gg/ZUZuyhMR6e"
         target="_blank"
         rel="noopener noreferrer"
         className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
